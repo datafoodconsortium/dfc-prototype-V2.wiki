@@ -13,7 +13,7 @@ DFC prototype side is using an OIDC implementation to deal with authentication. 
 The objective is then to create an account on this Authorization server and get the Access token that will help to link the Provider between both platforms.
 
 
-## Authenticating the API calls
+## Authorize the API calls
 
 The DFC Prototype is call your application with the Access Token provided in the step 1. You need to use this token in order to authenticate the request and also to link it with the user inside your application.
 The Access Token will be sent through a HTTP Header `Authorization: Bearer hereisthetoken123`.
